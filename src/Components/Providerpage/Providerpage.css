@@ -1,0 +1,88 @@
+.provider-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.provider-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border: 1px solid #dcdcdc;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.provider-left {
+  display: flex;
+  gap: 20px;
+  flex: 1;
+}
+
+.provider-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.provider-info h2 {
+  color: #0074b7;
+  margin-bottom: 5px;
+}
+
+.online-booking {
+  background-color: #2aa745;
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: 15px;
+  font-size: 14px;
+  display: inline-block;
+  margin-bottom: 5px;
+}
+
+.provider-rating {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.provider-info h4 {
+  margin-top: 10px;
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.provider-location {
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #333;
+}
+
+.provider-right {
+  text-align: right;
+  min-width: 200px;
+}
+
+.appointment-btn {
+  background-color: #0074b7;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.appointment-btn:hover {
+  background-color: #005a8c;
+}
+
+.provider-phone {
+  font-size: 14px;
+  color: #0074b7;
+  margin-bottom: 5px;
+}

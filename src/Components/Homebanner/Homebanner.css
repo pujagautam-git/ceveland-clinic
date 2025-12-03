@@ -1,0 +1,37 @@
+.home-banner {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.banner-overlay {
+  width: 100%;
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+}
+
+.banner-overlay h1 {
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 700;
+  max-width: 1200px;
+  margin: 0 auto;
+  line-height: 1.3;
+}
+
+@media (max-width: 768px) {
+  .home-banner {
+    height: 60vh;
+  }
+
+  .banner-overlay h1 {
+    font-size: 1.6rem;
+    padding: 0 10px;
+  }
+}
